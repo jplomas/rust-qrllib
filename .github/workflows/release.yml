@@ -41,7 +41,7 @@ jobs:
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
 
       - name: Update release PR
-        uses: release-plz/action@0c009e8bcc7a0cf564c8355753dd9864d9cc7edf # v0.5
+        uses: release-plz/action@8686ca571d2361e2d178be14c4ad8278e62ab296 # v0.5
         with:
           command: release-pr
         env:
@@ -81,7 +81,7 @@ jobs:
 
       - name: Run release-plz
         id: release-plz
-        uses: release-plz/action@0c009e8bcc7a0cf564c8355753dd9864d9cc7edf # v0.5
+        uses: release-plz/action@8686ca571d2361e2d178be14c4ad8278e62ab296 # v0.5
         with:
           command: release
         env:
